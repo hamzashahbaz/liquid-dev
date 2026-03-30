@@ -56,7 +56,7 @@ Select "shopify-developer" from the list.
 
 ## Author
 
-**Hamza Shahbaz** — Founder of [Devturn](https://devturn.dev), a Shopify development studio. 13+ years building for the web.
+**Hamza Shahbaz** — Founder of Hamza Digital, a Shopify Development Studio.
 
 ## License
 
