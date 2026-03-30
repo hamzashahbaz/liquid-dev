@@ -1,0 +1,13 @@
+{
+  "name": "liquid-dev",
+  "description": "Shopify Liquid development toolkit — templating reference, theme architecture, and an expert Shopify developer agent for building production themes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hamza Shahbaz",
+    "url": "https://devturn.dev"
+  },
+  "repository": "https://github.com/hamzashahbaz/liquid-dev",
+  "homepage": "https://devturn.dev",
+  "license": "MIT",
+  "keywords": ["shopify", "liquid", "theme", "ecommerce", "sections", "blocks", "online-store-2"]
+}
